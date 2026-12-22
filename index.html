@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <link rel="stylesheet" href="style.css">
+  <style>
+  
+    .fest-badge {
+      display: inline-block;
+      background-color: #fef08a;
+      color: #713f12;
+      border: 1px solid #facc15;
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+  </style>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IoBM Tech & Campus Fest 2026 - Official Event Promotion Page at Institute of Business Management, Karachi." />
+  <title>IoBM Tech & Campus Fest 2026</title>
+</head>
+<body>
+
+  <header>
+    <nav aria-label="Primary Navigation">
+       <a href="#home" style="color: #499ae6; font-size: 1.15rem; letter-spacing: 0.5px;"><strong>IoBM Fest 2026</strong></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#passes">Passes</a></li>
+        <li><a href="#contact">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <p>Institute of Business Management, Karachi</p>
+      <h1>IoBM Tech & Campus Fest 2026</h1>
+      <p>A full-day campus showcase featuring coding sprints, expert tech talks, startup booths, and student project demos.</p>
+      <a href="#contact">Register Now</a>
+      <a href="#schedule">View Schedule</a>
+    </section>
+
+    <section id="about">
+      <h2>About the Fest</h2>
+      <p>IoBM Tech & Campus Fest 2026 brings together university students, developers, designers, and industry leaders under one roof for learning, networking, and friendly competition.</p>
+      <article>
+        <h3>Who Can Join?</h3>
+        <p>Open to all undergraduate and graduate students passionate about technology, innovation, and campus culture.</p>
+      </article>
+      <article>
+        <h3>Event Highlights</h3>
+        <ul>
+          <li>Hands-on Web & AI Mini Hackathon</li>
+          <li>Keynote Sessions by Industry Professionals</li>
+          <li>Student Startup & Project Exhibition</li>
+          <li>Networking Lounge & Closing Awards</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <article>
+        <h3>09:30 AM – 10:30 AM | Opening Ceremony</h3>
+        <p>Welcome address, fest briefing, and keynote kickoff at the Main Auditorium.</p>
+      </article>
+      <article>
+        <h3>11:00 AM – 02:00 PM | Coding Sprint & Workshops</h3>
+        <p>Team-based web development challenge and interactive UI/UX workshop in Computer Labs.</p>
+      </article>
+      <article>
+        <h3>02:30 PM – 04:30 PM | Project Demos & Closing Awards</h3>
+        <p>Live judging, prize distribution, and closing ceremony.</p>
+      </article>
+    </section>
+
+    <section id="passes">
+      <h2>Event Passes</h2>
+      <article>
+        <h3>Standard Entry Pass</h3>
+        <p>Access to all keynote talks, project exhibition stalls, and the networking lounge.</p>
+        <p><strong>Fee:</strong> Free (with Student ID)</p>
+      </article>
+      <article>
+        <h3>Coding Sprint Pass</h3>
+        <p>Includes team registration for the hackathon, mentorship sessions, and digital certificates.</p>
+        <p><strong>Fee:</strong> PKR 500 / team</p>
+      </article>
+      <article>
+        <h3>All-Access VIP Pass</h3>
+        <p>Full access to workshops, competitions, priority auditorium seating, and event kit.</p>
+        <p><strong>Fee:</strong> PKR 800 / student</p>
+      </article>
+      <button id="toggleScheduleBtn" type="button">Highlight Morning Session</button>
+<p id="scheduleNote"></p>
+    </section>
+
+    <section id="contact">
+      <h2>Register / Contact Us</h2>
+      <p>Fill out the form below to reserve your spot or ask a question.</p>
+
+      <form id="registrationForm" action="#" method="post">
+        <div>
+          <label for="fullName">Full Name *</label><br />
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" minlength="3" required />
+        </div>
+
+        <div>
+          <label for="email">University Email *</label><br />
+          <input type="email" id="email" name="email" placeholder="example@iobm.edu.pk" required />
+        </div>
+
+        <div>
+          <label for="phone">Phone Number *</label><br />
+          <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" pattern="[0-9]{4}-?[0-9]{7}" required />
+        </div>
+
+        <div>
+          <label for="passType">Select Pass *</label><br />
+          <select id="passType" name="passType" required>
+            <option value="">-- Choose a Pass --</option>
+            <option value="standard">Standard Entry Pass</option>
+            <option value="sprint">Coding Sprint Pass</option>
+            <option value="vip">All-Access VIP Pass</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Message / Team Name (Optional)</label><br />
+          <textarea id="message" name="message" rows="4" placeholder="Write your message or team details..."></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Submit Registration</button>
+        </div>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 IoBM Tech & Campus Fest | Institute of Business Management, Korangi Creek, Karachi.</p>
+    <p>Contact: <a href="mailto:events@iobm.edu.pk">events@iobm.edu.pk</a></p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
